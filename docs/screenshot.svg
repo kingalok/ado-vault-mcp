@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#101827"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="700" fill="url(#bg)"/>
+  <rect x="80" y="90" width="1040" height="520" rx="16" fill="#0f172a" stroke="#26324a" stroke-width="2"/>
+  <rect x="80" y="90" width="1040" height="40" rx="16" fill="#111827"/>
+  <circle cx="110" cy="110" r="6" fill="#ef4444"/>
+  <circle cx="130" cy="110" r="6" fill="#f59e0b"/>
+  <circle cx="150" cy="110" r="6" fill="#22c55e"/>
+  <text x="190" y="116" font-family="Menlo, Monaco, Consolas, monospace" font-size="14" fill="#94a3b8">ado-vault-mcp</text>
+
+  <text x="120" y="170" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    $ python ado_mcp.py
+  </text>
+  <text x="120" y="210" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    INFO:     Started server process [12345]
+  </text>
+  <text x="120" y="240" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    INFO:     Uvicorn running on http://127.0.0.1:8000
+  </text>
+
+  <text x="120" y="300" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#38bdf8">
+    GET /  →  {"status":"ok","mcp_endpoint":"/mcp"}
+  </text>
+
+  <text x="120" y="360" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    Tool: list_failed_pipelines(days_back=7)
+  </text>
+  <text x="120" y="390" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    Found 2 failed runs:
+  </text>
+  <text x="120" y="420" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    - CI-Build (ID: 1042, 2026-02-05T13:22:10)
+  </text>
+  <text x="120" y="450" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    - Release (ID: 1041, 2026-02-04T09:12:33)
+  </text>
+
+  <text x="120" y="510" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    Tool: get_pipeline_logs(run_id=1042)
+  </text>
+  <text x="120" y="540" font-family="Menlo, Monaco, Consolas, monospace" font-size="16" fill="#e2e8f0">
+    First log (2048 chars): ...
+  </text>
+</svg>
